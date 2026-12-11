@@ -1,4 +1,4 @@
-# Explainable AI: Student Dropout - Group XX
+# Explainable AI: Student Dropout - Group 06
 
 **Members:** Roni Berri, Noah Boekelman, Irina Demina, Belén Remedi
 
