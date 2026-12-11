@@ -50,7 +50,7 @@ Each member reviewed the others code, report and poster.
 
 ## AI-use statement
 
-**Irina:** I used GitHub Copilot to help with small tasks I defined myself: changing plot layouts, fixing errors, and a final check of the code for correctness.
+**Irina:** I used GitHub Copilot for guiding me how to perform small-scale tasks defined by me, such as how to modify my plot template to obtain a desired layout, how to troubleshoot, and in some cases also fix, errors, and for performing a final check of the code for correctness and coherency.
 
 **Noah:** I used Claude (Fable 5.2, medium effort) to brainstorm and to help write code for Extra B. I decided what to build, and Claude helped with syntax and library details. I reviewed all code and checked the results myself. I rejected some of Claude's suggestions, for example an impossible counterfactual student (age 18 but applying through the over-23 route, mode 39).
 
